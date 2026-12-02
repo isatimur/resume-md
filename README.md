@@ -39,7 +39,7 @@ npx skills add isatimur/resume-md
 Command line (Node 20 or newer):
 
 ```bash
-npx resume-md render resume.json --theme swiss
+npx github:isatimur/resume-md render resume.json --theme swiss
 ```
 
 ## Ask your agent
