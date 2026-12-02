@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "resume-md",
+  "displayName": "Resume",
+  "version": "0.1.0",
+  "description": "Tell your agent about your work, get a CV that reads well to people and to hiring software. JSON Resume in; print-ready A4 or Letter HTML, an ATS-safe page, plain text and Markdown out. Five themes. Install: /plugin marketplace add isatimur/resume-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/resume-md/",
+  "repository": "https://github.com/isatimur/resume-md",
+  "license": "MIT",
+  "keywords": ["resume", "cv", "json-resume", "ats", "print", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

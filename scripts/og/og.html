@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Resume social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #f4f4f1; color: #111316; font-family: "Geist", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 24px/1 "Geist Mono", ui-monospace, monospace; display: flex; align-items: center; gap: 12px; }
+  .mark { width: 20px; height: 26px; border: 3px solid #111316; border-radius: 3px; background: #ffe24a; }
+  h1 { font: 400 112px/.9 "Instrument Serif", Georgia, serif; letter-spacing: -.03em; }
+  h1 em { display: block; width: fit-content; background: linear-gradient(transparent 58%, #ffe24a 58%, #ffe24a 92%, transparent 92%); }
+  p { font-size: 27px; line-height: 1.32; color: #33373c; max-width: 560px; }
+  .sheet { position: absolute; right: 250px; top: 40px; width: 360px; transform: rotate(-2deg); box-shadow: 0 2px 4px rgba(0,0,0,.08), 0 30px 60px rgba(20,30,25,.3); background: #fff; }
+  .machine { position: absolute; right: 48px; top: 210px; width: 340px; height: 380px; background: #0f1412; color: #c9f2d8; border-radius: 14px; padding: 18px 20px; transform: rotate(1.5deg); box-shadow: 0 28px 50px rgba(0,0,0,.4); font: 13px/1.55 "Geist Mono", ui-monospace, monospace; white-space: pre; overflow: hidden; }
+  #txt { display: block; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, #000 78%, transparent 100%), linear-gradient(#000 80%, transparent); -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .machine b { display: inline-block; margin-bottom: 10px; padding: 3px 7px; border-radius: 4px; background: #c9f2d8; color: #0f1412; font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name"><span class="mark"></span>resume-md</div>
+    <h1>One CV. <em>Two readers.</em></h1>
+    <p>Tell your agent about your work, get a CV that reads well to people and to hiring software.</p>
+  </div>
+  <img class="sheet" src="../../site/shots/accent.jpg" alt="">
+  <div class="machine"><b>Software reads</b>
+<span id="txt"></span></div>
+</body>
+</html>

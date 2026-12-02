@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/resume-md.schema.json",
+  "basics": {
+    "name": "Ingrid Solberg",
+    "label": "Senior Backend Engineer",
+    "email": "ingrid.solberg@example.com",
+    "phone": "+1 612 555 0187",
+    "url": "https://ingrid-solberg.example.dev",
+    "summary": "Backend engineer with nine years on payment and logistics systems. I like boring, well-tested services, clear runbooks and on-call rotations that let people sleep. Most at home in Go and PostgreSQL.",
+    "location": { "city": "Minneapolis", "region": "MN", "countryCode": "US" },
+    "profiles": [
+      { "network": "Code", "username": "isolberg", "url": "https://code.example.dev/isolberg" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Quillfeather Payments",
+      "position": "Senior Backend Engineer",
+      "location": "Remote",
+      "startDate": "2021-04",
+      "highlights": [
+        "Led the move of card authorisation from a single Rails app to three Go services, with no downtime during the cut-over.",
+        "Brought p99 checkout latency from 900 ms to 180 ms by batching ledger writes and adding a read replica for reporting.",
+        "Wrote the incident review template the team still uses; ran 30 blameless reviews.",
+        "Mentor two engineers through their first on-call rotation."
+      ]
+    },
+    {
+      "name": "Tallgrass Freight Systems",
+      "position": "Backend Engineer",
+      "location": "Minneapolis, MN",
+      "startDate": "2017-08",
+      "endDate": "2021-03",
+      "highlights": [
+        "Built the shipment tracking API used by 40 carrier partners, in Go with PostgreSQL and Kafka.",
+        "Replaced a nightly CSV import with event streaming, so drivers saw route changes in seconds, not hours.",
+        "Set up contract tests between services; integration failures in staging dropped by about half."
+      ]
+    },
+    {
+      "name": "Red Cedar University IT",
+      "position": "Junior Developer",
+      "location": "St. Paul, MN",
+      "startDate": "2015-06",
+      "endDate": "2017-07",
+      "highlights": [
+        "Maintained the course registration system (Python, Django) through two peak enrolment periods a year."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "tidequeue",
+      "description": "An open-source job queue for Go that stores jobs in PostgreSQL, with retries, priorities and a small web dashboard.",
+      "roles": ["Maintainer"],
+      "startDate": "2020-02",
+      "url": "https://code.example.dev/isolberg/tidequeue",
+      "keywords": ["Go", "PostgreSQL", "SKIP LOCKED"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Red Cedar University",
+      "studyType": "BS",
+      "area": "Computer Science",
+      "startDate": "2011-09",
+      "endDate": "2015-05"
+    }
+  ],
+  "skills": [
+    { "name": "Languages", "keywords": ["Go", "Python", "SQL", "TypeScript"] },
+    { "name": "Data", "keywords": ["PostgreSQL", "Kafka", "Redis", "ClickHouse"] },
+    { "name": "Infrastructure", "keywords": ["Kubernetes", "Terraform", "AWS", "OpenTelemetry"] },
+    { "name": "Practice", "keywords": ["API design", "incident review", "on-call", "mentoring"] }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Native" },
+    { "language": "Norwegian", "fluency": "Conversational" }
+  ],
+  "meta": { "theme": "mono", "paper": "letter", "pages": 1, "lang": "en" }
+}

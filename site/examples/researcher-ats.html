@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="resume-md">
+<title>Wanjiru Kamau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility;font-kerning:normal}
+body{background:#d8d9d4;min-height:100vh;display:flex;flex-wrap:wrap;gap:48px 40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.sheet{position:relative;flex:none;width:var(--w);min-height:var(--h);padding:var(--pt) var(--px) var(--pb);background:#fff;
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 44px rgba(0,0,0,.16);overflow-wrap:break-word;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.probe{position:absolute;top:0;inset-inline-start:0;width:0;height:calc(var(--h) - var(--pt) - var(--pb));visibility:hidden;pointer-events:none}
+.cv{position:relative;z-index:1;font-size:calc(var(--base) * var(--scale, 1));--air:1}
+.cv ul,.cv ol{list-style:none}
+.cv a{color:inherit;text-decoration:none}
+.cv strong{font-weight:inherit}
+.cv cite{font-style:inherit}
+.cv-entry,.cv-pub,.cv-pairs>li,.cv-p{break-inside:avoid}
+.cv-h,.cv-eh{break-after:avoid}
+.cv-contact .cv-ci{white-space:nowrap}
+.sheet.ats .cv-head,.sheet.ats .cv-sec,.sheet.ats .cv-entry{display:block}
+.sheet.ats .cv-eh{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.55em}
+.sheet.ats .cv-eh>*{grid-area:auto}
+.sheet.ats .cv-pairs{columns:auto;display:block}
+.fit-note{display:none;flex-basis:100%;max-width:60em;margin:0 auto;padding:12px 16px;border-radius:8px;background:#fff4d6;color:#4a3500;border:1px solid #e2c36b;font:500 15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+html[data-fit=overflow] .fit-note{display:block}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview .sheet{zoom:.62}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#202225}
+.preview figcaption span{color:#5d6066;font-weight:400}
+@media print{
+  html,body{background:none}
+  body{padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none;min-height:0}
+  .fit-note{display:none!important}
+}
+
+.theme-academic{color:#17181a;font-family:"EB Garamond","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP","Noto Serif",Garamond,"Iowan Old Style","Palatino Linotype",Georgia,serif;font-variant-numeric:oldstyle-nums}
+.theme-academic .cv{line-height:1.3}
+.theme-academic .cv-head{text-align:center;padding-bottom:calc(var(--air)*.75em);border-bottom:.25mm solid #17181a}
+.theme-academic .cv-name{font-size:2.25em;line-height:1.1;font-weight:500;letter-spacing:.07em;font-variant-caps:small-caps}
+.theme-academic .cv-label{margin-top:.15em;font-size:1.08em;font-style:italic;color:#55575c}
+.theme-academic .cv-contact{margin-top:.45em;font-size:.92em;font-variant-numeric:lining-nums}
+.theme-academic .cv-contact .cv-sep{color:#55575c}
+.theme-academic .cv-sec{margin-top:calc(var(--air)*1em)}
+.theme-academic .cv-h{margin-bottom:calc(var(--air)*.45em);padding-bottom:.12em;border-bottom:.2mm solid #b9bbc0;font-size:1.12em;font-weight:500;letter-spacing:.09em;font-variant-caps:small-caps;color:#1f3157}
+.theme-academic .cv-entry{display:grid;grid-template-columns:24mm 1fr;column-gap:4mm}
+.theme-academic .cv-entry+.cv-entry{margin-top:calc(var(--air)*.6em)}
+.theme-academic .cv-eh{display:contents}
+.theme-academic .cv-et{grid-column:2;grid-row:1;font-weight:600}
+.theme-academic .cv-eo{grid-column:2;grid-row:2}
+.theme-academic .cv-org{font-style:italic}
+.theme-academic .cv-place,.theme-academic .cv-eo .cv-sep{color:#55575c}
+.theme-academic .cv-ed{grid-column:1;grid-row:1 / span 2;align-self:start;padding-top:.05em;color:#55575c;font-variant-numeric:oldstyle-nums tabular-nums}
+.theme-academic .cv-ec{grid-column:2}
+.theme-academic .cv-es{margin-top:.15em}
+.theme-academic .cv-eb{margin-top:.15em}
+.theme-academic .cv-eb li{position:relative;padding-inline-start:1em}
+.theme-academic .cv-eb li::before{content:"";position:absolute;inset-inline-start:.2em;top:.62em;width:.25em;height:.25em;border-radius:50%;background:#17181a}
+.theme-academic .cv-en{margin-top:.1em;font-style:italic;color:#55575c}
+.theme-academic .cv-p+.cv-p{margin-top:.45em}
+.theme-academic .cv-sec-summary .cv-p{font-size:1.02em}
+.theme-academic .cv-pubs{counter-reset:pub}
+.theme-academic .cv-pub{position:relative;padding-inline-start:calc(24mm + 4mm);counter-increment:pub}
+.theme-academic .cv-pub+.cv-pub{margin-top:.38em}
+.theme-academic .cv-pub::before{content:"[" counter(pub) "]";position:absolute;inset-inline-start:0;color:#55575c;font-variant-numeric:lining-nums}
+.theme-academic .cv-pt{font-style:italic}
+.theme-academic .cv-self{font-weight:700}
+.theme-academic .cv-pp{color:#55575c}
+.theme-academic .cv-pairs li{padding-inline-start:calc(24mm + 4mm)}
+.theme-academic .cv-pairs li+li{margin-top:.2em}
+.theme-academic .cv-pk{font-style:italic}
+.theme-academic .cv-pl{color:#55575c}
+.theme-academic.ats .cv-entry{display:block}
+.theme-academic.ats .cv-eh{display:flex}
+.theme-academic.ats .cv-pub,.theme-academic.ats .cv-pairs li{padding-inline-start:2.2em}
+.theme-academic.ats .cv-pairs li{padding-inline-start:0}
+
+</style>
+</head>
+<body>
+<p class="fit-note" role="status">This CV does not fit on two pages at a readable size. Cut some text. resume-md will not shrink the type further.</p>
+<article class="sheet theme-academic ats" data-pages="2" data-min="0.833" style="--w:210mm;--h:297mm;--pt:17mm;--px:19mm;--pb:15mm;--base:10.8pt">
+<i class="probe" aria-hidden="true"></i>
+<div class="cv">
+<header class="cv-head">
+<h1 class="cv-name" dir="auto">Wanjiru Kamau</h1>
+<p class="cv-label" dir="auto">Postdoctoral Researcher, Computational Freshwater Ecology</p>
+<p class="cv-contact"><span class="cv-ci cv-ci-email" dir="auto"><a href="mailto:w.kamau@eldermere.example.ac.uk">w.kamau@eldermere.example.ac.uk</a></span><span class="cv-sep"> · </span><span class="cv-ci cv-ci-phone" dir="auto"><a href="tel:+447700900418">+44 7700 900 418</a></span><span class="cv-sep"> · </span><span class="cv-ci cv-ci-location" dir="auto">Eldermere, GB</span><span class="cv-sep"> · </span><span class="cv-ci cv-ci-url" dir="auto"><a href="https://wanjirukamau.example.org">wanjirukamau.example.org</a></span></p>
+</header>
+<section class="cv-sec cv-sec-summary">
+<h2 class="cv-h">Summary</h2>
+<div class="cv-body"><p class="cv-p" dir="auto">I build statistical models of how fish and invertebrate populations in rivers respond to drought and to dams, and I work with river managers to turn those models into decisions. My work joins long-term field surveys with Bayesian state-space models.</p></div>
+</section>
+<section class="cv-sec cv-sec-education">
+<h2 class="cv-h">Education</h2>
+<div class="cv-body"><div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">PhD, Ecology</h3><p class="cv-eo" dir="auto"><span class="cv-org">University of Eldermere</span></p><p class="cv-ed">2016 – 2020</p></div>
+<div class="cv-ec"><p class="cv-es" dir="auto">Thesis: Drought, dams and the persistence of river fish populations: a state-space approach. Supervisors: Prof. Helen Ashdown and Dr Tobias Wren.</p></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">MSc, Quantitative Biology</h3><p class="cv-eo" dir="auto"><span class="cv-org">University of Eldermere</span></p><p class="cv-ed">2015 – 2016</p></div>
+<div class="cv-ec"><p class="cv-en" dir="auto">Distinction</p></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">BSc, Zoology</h3><p class="cv-eo" dir="auto"><span class="cv-org">Mlima University</span></p><p class="cv-ed">2010 – 2014</p></div>
+<div class="cv-ec"><p class="cv-en" dir="auto">First Class Honours</p></div>
+</div></div>
+</section>
+<section class="cv-sec cv-sec-work">
+<h2 class="cv-h">Experience</h2>
+<div class="cv-body"><div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Postdoctoral Research Fellow</h3><p class="cv-eo" dir="auto"><span class="cv-org">Marlow Institute for Freshwater Science</span><span class="cv-sep"> · </span><span class="cv-place">Eldermere, UK</span></p><p class="cv-ed">2020 – Present</p></div>
+<div class="cv-ec"><p class="cv-es" dir="auto">Lead the modelling work package of a four-year project on river flows and fish recovery.</p><ul class="cv-eb"><li dir="auto">Built an open R package for fitting state-space population models to irregular survey data.</li><li dir="auto">Co-designed a flow-release trial with two river authorities, now in its third season.</li><li dir="auto">Supervise two PhD students and three MSc projects.</li></ul></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Graduate Teaching Assistant</h3><p class="cv-eo" dir="auto"><span class="cv-org">University of Eldermere</span><span class="cv-sep"> · </span><span class="cv-place">Eldermere, UK</span></p><p class="cv-ed">2017 – 2020</p></div>
+<div class="cv-ec"><ul class="cv-eb"><li dir="auto">Taught practical classes in statistics for biologists (second year, about 120 students).</li><li dir="auto">Led field-course weeks in river sampling for first-year students.</li></ul></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Research Assistant</h3><p class="cv-eo" dir="auto"><span class="cv-org">Rift Lakes Field Station</span><span class="cv-sep"> · </span><span class="cv-place">Naivasha, Kenya</span></p><p class="cv-ed">2014 – 2015</p></div>
+<div class="cv-ec"><ul class="cv-eb"><li dir="auto">Ran monthly fish and invertebrate surveys at twelve sites and kept the long-term database.</li></ul></div>
+</div></div>
+</section>
+<section class="cv-sec cv-sec-publications">
+<h2 class="cv-h">Publications</h2>
+<div class="cv-body"><ol class="cv-pubs"><li class="cv-pub" dir="auto"><span class="cv-au"><strong class="cv-self">W. Kamau</strong>, P. Oduya, T. Wren, H. Ashdown</span> <span class="cv-py">(2025)</span>. <cite class="cv-pt">Flow releases speed the recovery of juvenile salmonids after drought: evidence from a three-season trial</cite>. <span class="cv-pp">Journal of Applied River Ecology 14(2): 211–226</span>.</li><li class="cv-pub" dir="auto"><span class="cv-au"><strong class="cv-self">W. Kamau</strong>, L. Brandt</span> <span class="cv-py">(2024)</span>. <cite class="cv-pt">riverssm: state-space population models for irregular survey data in R</cite>. <span class="cv-pp">Methods in Population Modelling 9: e1043</span>.</li><li class="cv-pub" dir="auto"><span class="cv-au">S. Iyer, <strong class="cv-self">W. Kamau</strong>, H. Ashdown</span> <span class="cv-py">(2023)</span>. <cite class="cv-pt">When does a dam matter? Separating barrier and flow effects on fish occupancy</cite>. <span class="cv-pp">Freshwater Systems Review 31(4): 512–530</span>.</li><li class="cv-pub" dir="auto"><span class="cv-au"><strong class="cv-self">W. Kamau</strong>, M. Kiprono, T. Wren</span> <span class="cv-py">(2022)</span>. <cite class="cv-pt">Drought legacies in river invertebrate communities across a rainfall gradient</cite>. <span class="cv-pp">Annals of Riverine Science 58: 77–95</span>.</li><li class="cv-pub" dir="auto"><span class="cv-au"><strong class="cv-self">W. Kamau</strong>, H. Ashdown</span> <span class="cv-py">(2021)</span>. <cite class="cv-pt">Imperfect detection and the illusion of decline in electrofishing surveys</cite>. <span class="cv-pp">Journal of Applied Population Models 6(1): 1–18</span>.</li><li class="cv-pub" dir="auto"><span class="cv-au"><strong class="cv-self">W. Kamau</strong>, T. Wren, H. Ashdown</span> <span class="cv-py">(2020)</span>. <cite class="cv-pt">A Bayesian state-space model for fish counts with missing survey years</cite>. <span class="cv-pp">Annals of Riverine Science 55: 301–318</span>.</li><li class="cv-pub" dir="auto"><span class="cv-au">M. Kiprono, <strong class="cv-self">W. Kamau</strong>, J. Mwangi</span> <span class="cv-py">(2016)</span>. <cite class="cv-pt">Seasonal turnover of macroinvertebrates in a tropical lake inflow</cite>. <span class="cv-pp">Tropical Inland Waters Letters 22(3): 140–152</span>.</li></ol></div>
+</section>
+<section class="cv-sec cv-sec-awards">
+<h2 class="cv-h">Awards</h2>
+<div class="cv-body"><div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Early Career Research Fellowship (three years)</h3><p class="cv-eo" dir="auto"><span class="cv-org">Eldermere Freshwater Trust</span></p><p class="cv-ed">2023</p></div>
+<div class="cv-ec"></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Best student talk</h3><p class="cv-eo" dir="auto"><span class="cv-org">Lakeshore Ecology Workshop</span></p><p class="cv-ed">2019</p></div>
+<div class="cv-ec"></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Doctoral studentship</h3><p class="cv-eo" dir="auto"><span class="cv-org">University of Eldermere</span></p><p class="cv-ed">2016</p></div>
+<div class="cv-ec"></div>
+</div></div>
+</section>
+<section class="cv-sec cv-sec-projects">
+<h2 class="cv-h">Projects</h2>
+<div class="cv-body"><div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Rivers After Drought</h3><p class="cv-ed">2021 – 2025</p></div>
+<div class="cv-ec"><p class="cv-es" dir="auto">Four-year project with two river authorities on flow management and fish recovery. Role: modelling lead.</p></div>
+</div></div>
+</section>
+<section class="cv-sec cv-sec-skills">
+<h2 class="cv-h">Skills</h2>
+<div class="cv-body"><ul class="cv-pairs"><li dir="auto"><span class="cv-pk">Statistics</span><span class="cv-pc">: </span><span class="cv-pv">Bayesian hierarchical models, state-space models, occupancy models, Stan, NIMBLE</span></li><li dir="auto"><span class="cv-pk">Programming</span><span class="cv-pc">: </span><span class="cv-pv">R, Python, SQL, Git</span></li><li dir="auto"><span class="cv-pk">Fieldwork</span><span class="cv-pc">: </span><span class="cv-pv">electrofishing, kick sampling, flow gauging, boat licence</span></li></ul></div>
+</section>
+<section class="cv-sec cv-sec-languages">
+<h2 class="cv-h">Languages</h2>
+<div class="cv-body"><ul class="cv-pairs"><li dir="auto"><span class="cv-pk">English</span><span class="cv-pc">: </span><span class="cv-pv">Fluent</span></li><li dir="auto"><span class="cv-pk">Kiswahili</span><span class="cv-pc">: </span><span class="cv-pv">Native</span></li><li dir="auto"><span class="cv-pk">Gĩkũyũ</span><span class="cv-pc">: </span><span class="cv-pv">Native</span></li></ul></div>
+</section>
+<section class="cv-sec cv-sec-references">
+<h2 class="cv-h">References</h2>
+<div class="cv-body"><div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Prof. Helen Ashdown, University of Eldermere</h3></div>
+<div class="cv-ec"><p class="cv-es" dir="auto">PhD supervisor. h.ashdown@eldermere.example.ac.uk</p></div>
+</div>
+<div class="cv-entry">
+<div class="cv-eh"><h3 class="cv-et" dir="auto">Dr Tobias Wren, Marlow Institute for Freshwater Science</h3></div>
+<div class="cv-ec"><p class="cv-es" dir="auto">Postdoctoral line manager. t.wren@marlow.example.org</p></div>
+</div></div>
+</section>
+</div>
+</article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.sheet').forEach(function(s){var cv=s.querySelector('.cv'),probe=s.querySelector('.probe');if(!cv||!probe)return;var pages=+s.getAttribute('data-pages')||1,min=+s.getAttribute('data-min')||.9,sc=1,air=1;
+function set(){cv.style.setProperty('--scale',String(sc));cv.style.setProperty('--air',String(air));}
+function room(){return probe.offsetHeight*pages*(pages>1?.92:.99);}
+function over(){return cv.offsetHeight>room();}
+set();while(over()){if(air>.75)air=Math.round((air-.05)*100)/100;else if(sc>min)sc=Math.max(min,Math.round((sc-.01)*1000)/1000);else if(air>.6)air=Math.round((air-.05)*100)/100;else break;set();}
+s.setAttribute('data-scale',String(sc));s.setAttribute('data-air',String(air));if(over())bad++;});
+document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

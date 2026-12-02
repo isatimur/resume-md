@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "resume-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Tell your agent about your work, get a CV that reads well to people and to hiring software. Install via /plugin marketplace add isatimur/resume-md or npx skills add isatimur/resume-md.",
+  "plugins": [
+    {
+      "name": "resume-md",
+      "source": "./",
+      "description": "resume-md skill: your work history → JSON Resume → validate → three theme previews → a print-ready CV, an ATS-safe page, plain text and Markdown.",
+      "homepage": "https://isatimur.github.io/resume-md/",
+      "license": "MIT",
+      "keywords": ["resume", "cv", "json-resume", "ats", "agent-skill"]
+    }
+  ]
+}

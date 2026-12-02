@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema/resume-md.schema.json",
+  "basics": {
+    "name": "Wanjiru Kamau",
+    "label": "Postdoctoral Researcher, Computational Freshwater Ecology",
+    "email": "w.kamau@eldermere.example.ac.uk",
+    "phone": "+44 7700 900 418",
+    "url": "https://wanjirukamau.example.org",
+    "summary": "I build statistical models of how fish and invertebrate populations in rivers respond to drought and to dams, and I work with river managers to turn those models into decisions. My work joins long-term field surveys with Bayesian state-space models.",
+    "location": { "city": "Eldermere", "countryCode": "GB" }
+  },
+  "education": [
+    {
+      "institution": "University of Eldermere",
+      "studyType": "PhD",
+      "area": "Ecology",
+      "startDate": "2016-10",
+      "endDate": "2020-09",
+      "summary": "Thesis: Drought, dams and the persistence of river fish populations: a state-space approach. Supervisors: Prof. Helen Ashdown and Dr Tobias Wren."
+    },
+    {
+      "institution": "University of Eldermere",
+      "studyType": "MSc",
+      "area": "Quantitative Biology",
+      "startDate": "2015-09",
+      "endDate": "2016-09",
+      "score": "Distinction"
+    },
+    {
+      "institution": "Mlima University",
+      "studyType": "BSc",
+      "area": "Zoology",
+      "startDate": "2010-09",
+      "endDate": "2014-07",
+      "score": "First Class Honours"
+    }
+  ],
+  "work": [
+    {
+      "name": "Marlow Institute for Freshwater Science",
+      "position": "Postdoctoral Research Fellow",
+      "location": "Eldermere, UK",
+      "startDate": "2020-10",
+      "summary": "Lead the modelling work package of a four-year project on river flows and fish recovery.",
+      "highlights": [
+        "Built an open R package for fitting state-space population models to irregular survey data.",
+        "Co-designed a flow-release trial with two river authorities, now in its third season.",
+        "Supervise two PhD students and three MSc projects."
+      ]
+    },
+    {
+      "name": "University of Eldermere",
+      "position": "Graduate Teaching Assistant",
+      "location": "Eldermere, UK",
+      "startDate": "2017-01",
+      "endDate": "2020-06",
+      "highlights": [
+        "Taught practical classes in statistics for biologists (second year, about 120 students).",
+        "Led field-course weeks in river sampling for first-year students."
+      ]
+    },
+    {
+      "name": "Rift Lakes Field Station",
+      "position": "Research Assistant",
+      "location": "Naivasha, Kenya",
+      "startDate": "2014-08",
+      "endDate": "2015-08",
+      "highlights": [
+        "Ran monthly fish and invertebrate surveys at twelve sites and kept the long-term database."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Flow releases speed the recovery of juvenile salmonids after drought: evidence from a three-season trial",
+      "authors": ["W. Kamau", "P. Oduya", "T. Wren", "H. Ashdown"],
+      "publisher": "Journal of Applied River Ecology 14(2): 211–226",
+      "releaseDate": "2025"
+    },
+    {
+      "name": "riverssm: state-space population models for irregular survey data in R",
+      "authors": ["W. Kamau", "L. Brandt"],
+      "publisher": "Methods in Population Modelling 9: e1043",
+      "releaseDate": "2024"
+    },
+    {
+      "name": "When does a dam matter? Separating barrier and flow effects on fish occupancy",
+      "authors": ["S. Iyer", "W. Kamau", "H. Ashdown"],
+      "publisher": "Freshwater Systems Review 31(4): 512–530",
+      "releaseDate": "2023"
+    },
+    {
+      "name": "Drought legacies in river invertebrate communities across a rainfall gradient",
+      "authors": ["W. Kamau", "M. Kiprono", "T. Wren"],
+      "publisher": "Annals of Riverine Science 58: 77–95",
+      "releaseDate": "2022"
+    },
+    {
+      "name": "Imperfect detection and the illusion of decline in electrofishing surveys",
+      "authors": ["W. Kamau", "H. Ashdown"],
+      "publisher": "Journal of Applied Population Models 6(1): 1–18",
+      "releaseDate": "2021"
+    },
+    {
+      "name": "A Bayesian state-space model for fish counts with missing survey years",
+      "authors": ["W. Kamau", "T. Wren", "H. Ashdown"],
+      "publisher": "Annals of Riverine Science 55: 301–318",
+      "releaseDate": "2020"
+    },
+    {
+      "name": "Seasonal turnover of macroinvertebrates in a tropical lake inflow",
+      "authors": ["M. Kiprono", "W. Kamau", "J. Mwangi"],
+      "publisher": "Tropical Inland Waters Letters 22(3): 140–152",
+      "releaseDate": "2016"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Early Career Research Fellowship (three years)",
+      "date": "2023",
+      "awarder": "Eldermere Freshwater Trust"
+    },
+    {
+      "title": "Best student talk",
+      "date": "2019",
+      "awarder": "Lakeshore Ecology Workshop"
+    },
+    {
+      "title": "Doctoral studentship",
+      "date": "2016",
+      "awarder": "University of Eldermere"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Rivers After Drought",
+      "description": "Four-year project with two river authorities on flow management and fish recovery. Role: modelling lead.",
+      "startDate": "2021-01",
+      "endDate": "2025-12"
+    }
+  ],
+  "skills": [
+    { "name": "Statistics", "keywords": ["Bayesian hierarchical models", "state-space models", "occupancy models", "Stan", "NIMBLE"] },
+    { "name": "Programming", "keywords": ["R", "Python", "SQL", "Git"] },
+    { "name": "Fieldwork", "keywords": ["electrofishing", "kick sampling", "flow gauging", "boat licence"] }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "Kiswahili", "fluency": "Native" },
+    { "language": "Gĩkũyũ", "fluency": "Native" }
+  ],
+  "references": [
+    { "name": "Prof. Helen Ashdown, University of Eldermere", "reference": "PhD supervisor. h.ashdown@eldermere.example.ac.uk" },
+    { "name": "Dr Tobias Wren, Marlow Institute for Freshwater Science", "reference": "Postdoctoral line manager. t.wren@marlow.example.org" }
+  ],
+  "meta": { "theme": "academic", "paper": "a4", "pages": 2, "lang": "en", "authorNames": ["W. Kamau"] }
+}

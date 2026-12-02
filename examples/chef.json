@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/resume-md.schema.json",
+  "basics": {
+    "name": "Mateo Ferreira",
+    "label": "Head Chef · Northern Portuguese and live-fire cooking",
+    "email": "mateo.ferreira@example.com",
+    "phone": "+351 912 555 041",
+    "summary": "Head chef with twelve years in busy kitchens, from a hotel brigade to a forty-cover grill house. I cook the food of the Minho and the Douro with care for the farmers behind it, and I run kitchens where cooks learn, eat well and go home on time.",
+    "location": { "city": "Porto", "countryCode": "PT" },
+    "profiles": [
+      { "network": "Portfolio", "url": "https://mateoferreira.example.pt" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Brasa Lenta",
+      "position": "Head Chef",
+      "location": "Porto",
+      "startDate": "2020-03",
+      "summary": "A forty-cover grill house cooking over oak and vine cuttings.",
+      "highlights": [
+        "Wrote and cook a seasonal menu that changes every six weeks, built around six local farms and two day-boat fishermen.",
+        "Lead a brigade of nine; trained three commis who now run sections of their own.",
+        "Cut food waste by moving to whole-animal butchery and a daily staff meal from trim."
+      ]
+    },
+    {
+      "name": "Hotel Miradouro Azul",
+      "position": "Sous Chef",
+      "location": "Lisbon",
+      "startDate": "2016-05",
+      "endDate": "2020-02",
+      "highlights": [
+        "Ran the pass for breakfast, lunch and banquets of up to 220 guests.",
+        "Rebuilt the ordering and stock routine for three kitchens with one shared cold store.",
+        "Kept the kitchen's food-safety audits clean for four years."
+      ]
+    },
+    {
+      "name": "O Pátio de Sal",
+      "position": "Chef de Partie, then Junior Sous Chef",
+      "location": "Lisbon",
+      "startDate": "2012-09",
+      "endDate": "2016-04",
+      "highlights": [
+        "Ran the fish and larder sections in a tasting-menu kitchen of twelve cooks."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Escola de Hotelaria do Vale (Porto)",
+      "studyType": "Professional Diploma",
+      "area": "Culinary Arts",
+      "startDate": "2009-09",
+      "endDate": "2012-07"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Regional finalist, Young Chef of the North",
+      "date": "2018",
+      "awarder": "Douro Gastronomy Circle"
+    }
+  ],
+  "certificates": [
+    { "name": "Food Safety and HACCP, Level 3", "date": "2021-01" }
+  ],
+  "skills": [
+    { "name": "Kitchen", "keywords": ["live-fire cooking", "whole-animal butchery", "fish", "fermentation", "pastry basics"] },
+    { "name": "Running a kitchen", "keywords": ["menu costing", "ordering and stock", "rotas", "training", "HACCP"] }
+  ],
+  "languages": [
+    { "language": "Portuguese", "fluency": "Native" },
+    { "language": "Spanish", "fluency": "Fluent" },
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "French", "fluency": "Basic" }
+  ],
+  "meta": { "theme": "editorial", "paper": "a4", "pages": 1, "lang": "en" }
+}

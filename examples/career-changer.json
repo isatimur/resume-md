@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/resume-md.schema.json",
+  "basics": {
+    "name": "Rosa Lindqvist",
+    "label": "UX Researcher, formerly a secondary-school science teacher",
+    "email": "rosa.lindqvist@example.com",
+    "phone": "+1 503 555 0112",
+    "url": "https://rosalindqvist.example.com/case-studies",
+    "summary": "For eight years I taught chemistry to teenagers, which means I spent eight years watching people struggle with things that someone else designed. I now do that on purpose: I plan studies, run interviews and usability tests, and turn what I see into changes a team can ship.",
+    "location": { "city": "Portland", "region": "OR", "countryCode": "US" }
+  },
+  "work": [
+    {
+      "name": "Freelance",
+      "position": "UX Researcher",
+      "location": "Portland, OR",
+      "startDate": "2024-02",
+      "highlights": [
+        "Ran 18 moderated usability sessions for a public library's new holds and renewals app; the team fixed the top five problems before launch.",
+        "Planned and ran a diary study with 12 small-shop owners for a bookkeeping start-up, and presented the findings as journey maps."
+      ]
+    },
+    {
+      "name": "Eastmere Secondary School",
+      "position": "Chemistry Teacher and Head of Year 10",
+      "location": "Portland, OR",
+      "startDate": "2016-08",
+      "endDate": "2024-01",
+      "highlights": [
+        "Taught chemistry to about 150 students a year, from beginners to advanced classes.",
+        "Redesigned the lab safety briefing after watching where students went wrong; repeat incidents fell to none in two years.",
+        "Interviewed students and parents each term to plan support for the year group of 180."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Hollowbrook Public Library: holds and renewals",
+      "description": "Usability testing and an information architecture review of a mobile app, as a volunteer project.",
+      "roles": ["Lead researcher"],
+      "startDate": "2024-03",
+      "endDate": "2024-06",
+      "keywords": ["usability testing", "card sorting", "Figma"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Cascade Design Institute",
+      "studyType": "Certificate",
+      "area": "UX Research and Design",
+      "startDate": "2023-01",
+      "endDate": "2023-12"
+    },
+    {
+      "institution": "Willamette Valley College",
+      "studyType": "BSc",
+      "area": "Chemistry, with teaching licence",
+      "startDate": "2011-09",
+      "endDate": "2015-06"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Eastmere Learning Collective",
+      "position": "Saturday tutor",
+      "startDate": "2019-09",
+      "summary": "Help adults return to study, mostly maths and science."
+    }
+  ],
+  "skills": [
+    { "name": "Research", "keywords": ["interviews", "usability testing", "diary studies", "surveys", "synthesis"] },
+    { "name": "Tools", "keywords": ["Figma", "Dovetail", "Maze", "Google Forms"] },
+    { "name": "From teaching", "keywords": ["explaining clearly", "running a room", "patience"] }
+  ],
+  "meta": { "theme": "accent", "paper": "letter", "pages": 1, "lang": "en" }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "resume-md",
+  "version": "0.1.0",
+  "description": "Tell your agent about your work, get a CV that reads well to people and to hiring software. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "resume-md": "cli/resume-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "json-resume",
+    "ats",
+    "print",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/resume-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/resume-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/resume-md/issues"
+  },
+  "license": "MIT"
+}

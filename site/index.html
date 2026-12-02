@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume · Tell your agent about your work, get a CV that reads well to people and to hiring software.</title>
+<meta name="description" content="Tell your agent about your work, get a CV that reads well to people and to hiring software. An open-source agent skill and zero-dependency Node CLI for JSON Resume files.">
+<link rel="canonical" href="https://isatimur.github.io/resume-md/">
+<meta name="theme-color" content="#f4f4f1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Resume">
+<meta property="og:description" content="Tell your agent about your work, get a CV that reads well to people and to hiring software.">
+<meta property="og:url" content="https://isatimur.github.io/resume-md/">
+<meta property="og:image" content="https://isatimur.github.io/resume-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Resume: a printed CV in the Swiss grid theme next to the plain text that hiring software reads.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="resume-md home"><span class="mark" aria-hidden="true"></span>resume-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#ats">Hiring software</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/resume-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Resume · an agent skill for CVs</p>
+        <h1>One CV. <em>Two readers.</em></h1>
+        <p class="lede">Tell your agent about your work. It writes a JSON Resume file and prints a CV that reads well to people and to hiring software.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#themes">See the five themes</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/resume-md</code></p>
+      </div>
+      <div class="hero-art">
+        <figure class="paper">
+          <a href="examples/backend-engineer-mono.html"><img src="shots/mono.jpg" width="1632" height="2110" alt="Ingrid Solberg's CV in the engineer mono theme: a monospaced name, green section marks and right-aligned ISO dates"></a>
+          <figcaption><span class="tag">People see</span> the printed page</figcaption>
+        </figure>
+        <figure class="machine">
+          <figcaption><span class="tag tag-dark">Software reads</span> the same words</figcaption>
+          <pre aria-label="The plain-text export of the same CV"><!-- txt:start -->Ingrid Solberg
+Senior Backend Engineer
+ingrid.solberg@example.com | +1 612 555 0187 | Minneapolis, MN | ingrid-solberg.example.dev | code.example.dev/isolberg
+
+SUMMARY
+Backend engineer with nine years on payment and logistics systems. I like
+boring, well-tested services, clear runbooks and on-call rotations that let
+people sleep. Most at home in Go and PostgreSQL.
+
+SKILLS
+Languages: Go, Python, SQL, TypeScript
+Data: PostgreSQL, Kafka, Redis, ClickHouse
+Infrastructure: Kubernetes, Terraform, AWS, OpenTelemetry
+Practice: API design, incident review, on-call, mentoring
+
+EXPERIENCE
+Senior Backend Engineer, Quillfeather Payments (Remote)
+Apr 2021 – Present
+- Led the move of card authorisation from a single Rails app to three Go
+  services, with no downtime during the cut-over.
+- Brought p99 checkout latency from 900 ms to 180 ms by batching ledger writes
+  and adding a read replica for reporting.
+- Wrote the incident review template the team still uses; ran 30 blameless
+  reviews.<!-- txt:end --></pre>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-n" aria-hidden="true">1</span>
+          <h3>Talk about your work</h3>
+          <p>Paste an old CV, a LinkedIn export or plain notes. The agent asks for what is missing, such as a start date. It never invents an employer, a date or a result.</p>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">2</span>
+          <h3>Pick a look</h3>
+          <p>The agent writes a JSON Resume file and shows your CV in three themes side by side. You choose one, and A4 or US Letter.</p>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">3</span>
+          <h3>Print, send, paste</h3>
+          <p>You get one HTML page that fits one or two pages. Save it as PDF. For job portals, take the ATS-safe page or the plain text.</p>
+        </li>
+      </ol>
+      <blockquote class="ask">“Make my CV from these notes. One page, A4. I want it to look calm and serious.”</blockquote>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five type systems</h2>
+      <p class="section-lede">Every image here is real output from the engine, on a fictional person. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/nurse-swiss.html"><img src="shots/swiss.jpg" width="1586" height="2244" loading="lazy" alt="Swiss grid theme: an Arabic CV for a nurse, right to left, with a heavy grotesk name, red title and section names in a side column"></a>
+          <figcaption><b>swiss</b> Swiss grid. One grotesk, a heavy name, one red accent. Shown in Arabic, right to left.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/chef-editorial.html"><img src="shots/editorial.jpg" width="1586" height="2244" loading="lazy" alt="Editorial serif theme: a chef's CV with a large centred serif name, a drop cap and wine-red section rules"></a>
+          <figcaption><b>editorial</b> Editorial serif. A magazine page: centred name, drop cap, quiet rules.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/backend-engineer-mono.html"><img src="shots/mono.jpg" width="1632" height="2110" loading="lazy" alt="Engineer mono theme: a backend engineer's CV with a monospaced name, green section marks and ISO dates"></a>
+          <figcaption><b>mono</b> Engineer mono. Monospace headings, ISO dates, a sans for the reading.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/career-changer-accent.html"><img src="shots/accent.jpg" width="1632" height="2110" loading="lazy" alt="Accent column theme: a career changer's CV with a full-height cobalt column holding white section names"></a>
+          <figcaption><b>accent</b> Accent column. A cobalt column and a big expressive name.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/researcher-academic.html"><img src="shots/academic.jpg" width="1586" height="2244" loading="lazy" alt="Classic academic theme: a researcher's two-page CV in Garamond with small-capital headings, a date column and numbered publications"></a>
+          <figcaption><b>academic</b> Classic academic CV. Garamond, a date column, numbered publications.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="ats" aria-labelledby="ats-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="ats-title">Made for hiring software too</h2>
+        <p class="section-lede">Many employers run CVs through an applicant tracking system before a person reads them. Every theme has an ATS-safe mode for that.</p>
+        <ul class="facts">
+          <li><b>Real text.</b> Every word is selectable text. No photos, no icons in place of words.</li>
+          <li><b>One reading order.</b> Name, title, contact, then each section in turn. A test prints every theme to PDF and checks the order.</li>
+          <li><b>Standard section names.</b> Experience, Education, Skills, in each supported language.</li>
+          <li><b>Plain text and Markdown.</b> Paste the same CV into a job portal form or a README.</li>
+          <li><b>Readable type.</b> The type shrinks to fit one or two pages, but never below 9 pt.</li>
+        </ul>
+      </div>
+      <figure class="ats-shot">
+        <a href="examples/researcher-ats.html"><img src="shots/ats.jpg" width="1586" height="2244" loading="lazy" alt="The researcher's CV in ATS-safe mode: one column, plain headings, the publications as a numbered list"></a>
+        <figcaption>The academic CV, ATS-safe: one column, one order.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Five fictional people. Open each in any theme, in ATS-safe mode, or as plain text and Markdown.</p>
+      <div class="table-scroll">
+        <table class="examples">
+          <thead><tr><th scope="col">Person</th><th scope="col">Themes</th><th scope="col">Exports</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span lang="ar" dir="rtl">مريم الخطيب</span><small>ICU nurse, Arabic, one page</small></th><td><a href="examples/nurse-swiss.html">swiss</a> <a href="examples/nurse-editorial.html">editorial</a> <a href="examples/nurse-mono.html">mono</a> <a href="examples/nurse-accent.html">accent</a> <a href="examples/nurse-academic.html">academic</a></td><td><a href="examples/nurse-ats.html">ATS</a> <a href="examples/nurse.txt">txt</a> <a href="examples/nurse.md">md</a></td></tr>
+            <tr><th scope="row">Ingrid Solberg<small>Backend engineer, US Letter</small></th><td><a href="examples/backend-engineer-swiss.html">swiss</a> <a href="examples/backend-engineer-editorial.html">editorial</a> <a href="examples/backend-engineer-mono.html">mono</a> <a href="examples/backend-engineer-accent.html">accent</a> <a href="examples/backend-engineer-academic.html">academic</a></td><td><a href="examples/backend-engineer-ats.html">ATS</a> <a href="examples/backend-engineer.txt">txt</a> <a href="examples/backend-engineer.md">md</a></td></tr>
+            <tr><th scope="row">Mateo Ferreira<small>Head chef, A4</small></th><td><a href="examples/chef-swiss.html">swiss</a> <a href="examples/chef-editorial.html">editorial</a> <a href="examples/chef-mono.html">mono</a> <a href="examples/chef-accent.html">accent</a> <a href="examples/chef-academic.html">academic</a></td><td><a href="examples/chef-ats.html">ATS</a> <a href="examples/chef.txt">txt</a> <a href="examples/chef.md">md</a></td></tr>
+            <tr><th scope="row">Wanjiru Kamau<small>Postdoc, two pages, publications</small></th><td><a href="examples/researcher-swiss.html">swiss</a> <a href="examples/researcher-editorial.html">editorial</a> <a href="examples/researcher-mono.html">mono</a> <a href="examples/researcher-accent.html">accent</a> <a href="examples/researcher-academic.html">academic</a></td><td><a href="examples/researcher-ats.html">ATS</a> <a href="examples/researcher.txt">txt</a> <a href="examples/researcher.md">md</a></td></tr>
+            <tr><th scope="row">Rosa Lindqvist<small>Teacher turned UX researcher</small></th><td><a href="examples/career-changer-swiss.html">swiss</a> <a href="examples/career-changer-editorial.html">editorial</a> <a href="examples/career-changer-mono.html">mono</a> <a href="examples/career-changer-accent.html">accent</a> <a href="examples/career-changer-academic.html">academic</a></td><td><a href="examples/career-changer-ats.html">ATS</a> <a href="examples/career-changer.txt">txt</a> <a href="examples/career-changer.md">md</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/resume-md
+/plugin install resume-md@resume-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/resume-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx resume-md render resume.json --theme swiss
+npx resume-md render resume.json --format txt</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Your existing JSON Resume file works as it is.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true"></span>resume-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/resume-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

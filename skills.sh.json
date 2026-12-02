@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Resume",
+      "description": "Tell your agent about your work, get a CV that reads well to people and to hiring software.",
+      "skills": ["resume-md"]
+    }
+  ]
+}
