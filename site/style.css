@@ -112,7 +112,7 @@ main > section { padding: 96px 0; }
 
 .install { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .install > div { min-width: 0; }
-.install pre { margin: 12px 0 0; padding: 16px; background: var(--screen); color: var(--screen-ink); border-radius: 10px; overflow-x: auto; line-height: 1.6; }
+.install pre { margin: 12px 0 0; padding: 16px; background: var(--screen); color: var(--screen-ink); border-radius: 10px; overflow-x: auto; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
 .note { margin-top: 20px; color: var(--muted); }
 
 .foot { border-top: 2px solid var(--ink); padding: 36px 0 48px; font-size: 15px; color: var(--muted); }
